@@ -1,0 +1,6 @@
+{
+  "name": "తెలివితేటలు — 2-Day Telugu Story Classroom",
+  "description": "Interactive 2-day government school Telugu lesson for 'తెలివితేటలు' with synchronized multi-character Gemini Telugu voices, animated theatre stage, vocabulary drills, and logical deduction activities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
